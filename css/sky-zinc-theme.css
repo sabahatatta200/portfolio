@@ -1203,3 +1203,23 @@ html:has(body.menu-open) { overflow-y: hidden; }
 
 /* International engineering additions */
 .international-note{margin:16px 0;line-height:1.65;font-size:14px;max-width:75ch}.international-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin:24px 0}.international-grid article,.architecture-panel{border:1px solid #94a3b8;border-radius:14px;padding:22px;min-width:0}.international-grid h3,.architecture-panel h3{font-size:20px;margin-bottom:12px}.architecture-flow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:18px 0}.architecture-flow span{padding:12px;border:1px solid #94a3b8;border-radius:8px;font-weight:600}.engineering-details{margin-top:15px;font-size:14px;line-height:1.6}.engineering-details summary{cursor:pointer;font-weight:600}.engineering-details p{margin-top:10px}.hero h1{overflow-wrap:normal}.hero-actions{flex-wrap:wrap}.international-note p{margin-top:8px}
+/* Consistent card footers: tags and demo links occupy separate rows. */
+.mini-project-body{flex:1 1 auto;min-width:0}
+.mini-project-thumb{flex-shrink:0}
+.mini-project-body p{display:block;overflow:visible;-webkit-line-clamp:unset;flex:1 0 auto}
+.mini-project-tags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:9px;margin-top:auto}
+.mini-project-tags b{min-width:0;text-align:center;line-height:1.25;overflow-wrap:anywhere}
+.mini-project-tags a{grid-column:1/-1;justify-self:end;margin-left:0;line-height:1.25;text-align:center;max-width:100%}
+.hero-info a,.contact-list strong{overflow-wrap:anywhere;min-width:0}
+
+/* Featured projects heading: keep the CTA clear of the title. */
+#projects .section-heading-clean {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
+}
+#projects .section-heading-clean > .button { margin: 0; max-width: 100%; }
+@media (max-width: 767.98px) {
+  #projects .section-heading-clean { gap: 22px; }
+}
